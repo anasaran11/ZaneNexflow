@@ -131,9 +131,9 @@ const AdvisoryReport = () => {
                 <div className="w-20 h-20 border-4 border-navy-600 rounded-full absolute top-0 left-0 animate-spin border-t-transparent"></div>
               </div>
               <div className="w-12 h-12 bg-gradient-to-r from-navy-600 to-navy-800 rounded-xl flex items-center justify-center mx-auto mb-4">
-                <span className="text-white font-bold text-lg">Z</span>
+                <Brain className="w-6 h-6 text-white" />
               </div>
-              <h2 className="text-2xl font-bold text-navy-900 mb-2">Zane AI is reviewing your profile...</h2>
+              <h2 className="text-2xl font-bold text-navy-900 mb-2">Nexflow is reviewing your profile...</h2>
               <p className="text-navy-600">Generating personalized career insights just for you</p>
             </div>
             
@@ -165,9 +165,9 @@ const AdvisoryReport = () => {
             </div>
             <div className="flex items-center space-x-2">
               <div className="w-8 h-8 bg-gradient-to-r from-navy-600 to-navy-800 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-sm">Z</span>
+                <Brain className="w-5 h-5 text-white" />
               </div>
-              <span className="text-navy-800 font-bold text-xl">Zane AI</span>
+              <span className="text-navy-800 font-bold text-xl">Nexflow</span>
             </div>
           </div>
         </div>
@@ -301,7 +301,7 @@ const AdvisoryReport = () => {
           <div className="text-center mt-12 py-8 border-t border-navy-100">
             <div className="flex items-center justify-center space-x-2 mb-2">
               <div className="w-6 h-6 bg-gradient-to-r from-navy-600 to-navy-800 rounded flex items-center justify-center">
-                <span className="text-white font-bold text-xs">Z</span>
+                <Brain className="w-5 h-5 text-white" />
               </div>
               <span className="text-navy-600 font-semibold">ZaneProEd</span>
             </div>

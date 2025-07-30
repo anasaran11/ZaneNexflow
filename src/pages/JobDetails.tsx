@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -29,7 +28,7 @@ We're looking for a dedicated healthcare professional to join our clinical resea
     
     responsibilities: [
       "Monitor clinical trial conduct at investigational sites",
-      "Ensure protocol compliance and data quality",
+      "Ensure protocol compliance and data quality", 
       "Coordinate with principal investigators and site staff",
       "Review and verify clinical data for accuracy",
       "Conduct site initiation and close-out visits",
@@ -85,7 +84,7 @@ We're looking for a dedicated healthcare professional to join our clinical resea
               <Brain className="w-6 h-6 text-white" />
             </div>
             <div>
-              <span className="text-navy-700 font-bold text-xl">Zane AI</span>
+              <span className="text-navy-700 font-bold text-xl">Nexflow</span>
               <p className="text-slate-600 text-sm">by ZaneProEd</p>
             </div>
           </div>

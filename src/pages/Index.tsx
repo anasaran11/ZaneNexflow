@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -22,7 +21,7 @@ const Index = () => {
               <Brain className="w-6 h-6 text-white" />
             </div>
             <div>
-              <span className="text-navy-700 font-bold text-xl">Zane AI</span>
+              <span className="text-navy-700 font-bold text-xl">Nexflow</span>
               <p className="text-slate-600 text-sm">by ZaneProEd</p>
             </div>
           </div>
@@ -49,7 +48,7 @@ const Index = () => {
             
             <h1 className="text-5xl md:text-7xl font-bold text-navy-800 mb-6 leading-tight animate-fade-in">
               Meet
-              <span className="bg-gradient-to-r from-navy-600 to-autumn-500 bg-clip-text text-transparent"> Zane AI</span>
+              <span className="bg-gradient-to-r from-navy-600 to-autumn-500 bg-clip-text text-transparent"> Nexflow</span>
             </h1>
             
             <p className="text-xl text-navy-600 font-medium mb-4 animate-fade-in">Smart Career Mapping for Healthcare Professionals</p>
@@ -158,7 +157,7 @@ const Index = () => {
       <section id="features" className="bg-slate-50 py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-navy-800 mb-4">Why Choose Zane AI</h2>
+            <h2 className="text-4xl font-bold text-navy-800 mb-4">Why Choose Nexflow</h2>
             <p className="text-xl text-slate-600">Everything you need for healthcare career success</p>
           </div>
 
@@ -218,9 +217,9 @@ const Index = () => {
         <div className="container mx-auto px-4 text-center">
           <div className="max-w-3xl mx-auto">
             <h2 className="text-4xl font-bold text-white mb-6">Ready to Transform Your Healthcare Career?</h2>
-            <p className="text-xl text-white/90 mb-8">Join thousands of healthcare graduates who've accelerated their career success with Zane AI</p>
+            <p className="text-xl text-white/90 mb-8">Join thousands of healthcare graduates who've accelerated their career success with Nexflow</p>
             <Button onClick={handleGetStarted} size="lg" className="bg-white text-navy-700 hover:bg-slate-100 px-12 py-4 text-xl font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
-              Begin Your Journey with Zane AI
+              Begin Your Journey with Nexflow
             </Button>
           </div>
         </div>
@@ -235,7 +234,7 @@ const Index = () => {
                 <Brain className="w-5 h-5 text-white" />
               </div>
               <div>
-                <span className="text-navy-700 font-bold text-lg">Zane AI</span>
+                <span className="text-navy-700 font-bold text-lg">Nexflow</span>
                 <p className="text-slate-500 text-sm">by ZaneProEd</p>
               </div>
             </div>

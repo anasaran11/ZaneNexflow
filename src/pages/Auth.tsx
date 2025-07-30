@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -65,7 +64,7 @@ const Auth = () => {
               <Brain className="w-5 h-5 text-white" />
             </div>
             <div>
-              <span className="text-navy-700 font-bold text-lg">Zane AI</span>
+              <span className="text-navy-700 font-bold text-lg">Nexflow</span>
               <p className="text-slate-500 text-xs">by ZaneProEd</p>
             </div>
           </div>
@@ -79,7 +78,7 @@ const Auth = () => {
               <User className="w-8 h-8 text-white" />
             </div>
             <h1 className="text-3xl font-bold text-navy-800 mb-2">
-              {isLogin ? 'Welcome Back' : 'Join Zane AI'}
+              {isLogin ? 'Welcome Back' : 'Join Nexflow'}
             </h1>
             <p className="text-slate-600">
               {isLogin ? 'Sign in to your account' : 'Create your account to get started'}

@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -23,7 +22,7 @@ const RecruiterDashboard = () => {
     },
     {
       id: 2,
-      title: "Pharmaceutical Sales Manager",
+      title: "Pharmaceutical Sales Manager", 
       applications: 18,
       status: "active",
       location: "Delhi",
@@ -44,7 +43,7 @@ const RecruiterDashboard = () => {
       id: 2,
       candidateName: "Rahul Patel",
       position: "Clinical Research Associate",
-      experience: "3 years",
+      experience: "3 years", 
       status: "shortlisted",
       appliedDate: "2024-01-14"
     }
@@ -60,7 +59,7 @@ const RecruiterDashboard = () => {
               <Brain className="w-6 h-6 text-white" />
             </div>
             <div>
-              <span className="text-navy-700 font-bold text-xl">Zane AI</span>
+              <span className="text-navy-700 font-bold text-xl">Nexflow</span>
               <p className="text-slate-600 text-sm">Talent Portal</p>
             </div>
           </div>

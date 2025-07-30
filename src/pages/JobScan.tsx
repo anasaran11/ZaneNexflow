@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -12,14 +11,14 @@ const JobScan = () => {
   const navigate = useNavigate();
   const [scanProgress, setScanProgress] = useState(0);
   const [isScanning, setIsScanning] = useState(true);
-  const [currentPhase, setCurrentPhase] = useState('🔍 Zane AI is scanning 10,000+ listings to find your match...');
+  const [currentPhase, setCurrentPhase] = useState('🔍 Nexflow is scanning 10,000+ listings to find your match...');
   const [showJobs, setShowJobs] = useState(false);
   
   const studentData = location.state?.studentData || {};
   const careerPath = location.state?.careerPath || 'Healthcare';
 
   const scanPhases = [
-    '🔍 Zane AI is scanning 10,000+ listings to find your match...',
+    '🔍 Nexflow is scanning 10,000+ listings to find your match...',
     '🎯 Filtering positions based on your profile...',
     '🧠 AI analyzing skill compatibility...',
     '📊 Ranking opportunities by fit score...',
@@ -144,7 +143,7 @@ const JobScan = () => {
               </div>
               
               <div className="w-12 h-12 bg-gradient-to-r from-navy-600 to-navy-800 rounded-xl flex items-center justify-center mx-auto mb-4">
-                <span className="text-white font-bold text-lg">Z</span>
+                <span className="text-white font-bold text-lg">N</span>
               </div>
               <h2 className="text-2xl font-bold text-navy-900 mb-2">Scanning Job Market</h2>
               <p className="text-navy-600">AI-powered job matching in progress...</p>
@@ -176,9 +175,9 @@ const JobScan = () => {
             </div>
             <div className="flex items-center space-x-2">
               <div className="w-8 h-8 bg-gradient-to-r from-navy-600 to-navy-800 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-sm">Z</span>
+                <span className="text-white font-bold text-sm">N</span>
               </div>
-              <span className="text-navy-800 font-bold text-xl">Zane AI</span>
+              <span className="text-navy-800 font-bold text-xl">Nexflow</span>
             </div>
           </div>
         </div>
@@ -196,7 +195,7 @@ const JobScan = () => {
               🎯 {jobListings.length} Perfect Matches Found
             </h1>
             <p className="text-xl text-navy-600 max-w-2xl mx-auto">
-              Zane AI has identified the best opportunities matching your {careerPath} background and skills
+              Nexflow has identified the best opportunities matching your {careerPath} background and skills
             </p>
           </div>
 
@@ -324,7 +323,7 @@ const JobScan = () => {
           <div className="text-center mt-12 py-8 border-t border-navy-100">
             <div className="flex items-center justify-center space-x-2 mb-2">
               <div className="w-6 h-6 bg-gradient-to-r from-navy-600 to-navy-800 rounded flex items-center justify-center">
-                <span className="text-white font-bold text-xs">Z</span>
+                <span className="text-white font-bold text-xs">N</span>
               </div>
               <span className="text-navy-600 font-semibold">ZaneProEd</span>
             </div>
