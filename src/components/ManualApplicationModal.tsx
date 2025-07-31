@@ -340,7 +340,7 @@ Pharm.D Graduate | Clinical Research Professional`;
         <div className="text-center text-sm text-white/60 mt-4 p-4 bg-white/5 rounded-lg border border-white/10">
           <div className="flex items-center justify-center gap-2 mb-2">
             <div className="w-1 h-1 bg-blue-400 rounded-full"></div>
-            <span className="font-medium">Zane AI Professional Documents</span>
+            <span className="font-medium">Nexflow Professional Documents</span>
             <div className="w-1 h-1 bg-purple-400 rounded-full"></div>
           </div>
           <p>💼 Professionally crafted • 🎯 ATS-optimized • 🔄 Tailored for each application</p>

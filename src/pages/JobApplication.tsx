@@ -139,7 +139,7 @@ For: ${job.title} at ${job.company}
               <Brain className="w-6 h-6 text-white" />
             </div>
             <div>
-              <span className="text-navy-700 font-bold text-xl">Zane AI</span>
+              <span className="text-navy-700 font-bold text-xl">Nexflow</span>
               <p className="text-slate-600 text-sm">by ZaneProEd</p>
             </div>
           </div>

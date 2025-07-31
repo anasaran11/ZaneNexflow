@@ -94,7 +94,7 @@ const Intake = () => {
               <Brain className="w-5 h-5 text-white" />
             </div>
             <div>
-              <span className="text-navy-700 font-bold text-lg">Zane AI</span>
+              <span className="text-navy-700 font-bold text-lg">Nexflow</span>
               <p className="text-slate-500 text-xs">by ZaneProEd</p>
             </div>
           </div>
@@ -108,7 +108,7 @@ const Intake = () => {
               <Brain className="w-4 h-4 mr-2" />
               Career Intelligence Intake
             </div>
-            <h1 className="text-3xl font-bold text-navy-800 mb-2">Tell Zane AI About Yourself</h1>
+            <h1 className="text-3xl font-bold text-navy-800 mb-2">Tell Nexflow About Yourself</h1>
             <p className="text-slate-600">Help me understand your profile to build the perfect career path</p>
           </div>
           
@@ -445,16 +445,16 @@ const CareerGoalsStep = ({ formData, updateFormData }: any) => (
             <SelectValue placeholder="Select your preferred healthcare industry" />
           </SelectTrigger>
           <SelectContent className="bg-white border-slate-200 rounded-lg">
-            <SelectItem value="clinical-pharmacy">🏥 Clinical Pharmacy & Hospitals</SelectItem>
-            <SelectItem value="pharma-industry">🧪 Healthcare Industry</SelectItem>
-            <SelectItem value="clinical-research">🔬 Clinical Research & CROs</SelectItem>
-            <SelectItem value="regulatory">📋 Regulatory Affairs</SelectItem>
-            <SelectItem value="pharma-tech">💻 Healthcare Technology</SelectItem>
-            <SelectItem value="academic">🎓 Academia & Teaching</SelectItem>
-            <SelectItem value="medical-writing">📝 Medical Writing</SelectItem>
-            <SelectItem value="consulting">💼 Healthcare Consulting</SelectItem>
-            <SelectItem value="international">🌍 International Opportunities</SelectItem>
-            <SelectItem value="entrepreneurship">🚀 Healthcare Entrepreneurship</SelectItem>
+            <SelectItem value="clinical-pharmacy"> Clinical Pharmacy & Hospitals</SelectItem>
+            <SelectItem value="pharma-industry"> Healthcare Industry</SelectItem>
+            <SelectItem value="clinical-research"> Clinical Research & CROs</SelectItem>
+            <SelectItem value="regulatory"> Regulatory Affairs</SelectItem>
+            <SelectItem value="pharma-tech"> Healthcare Technology</SelectItem>
+            <SelectItem value="academic"> Academia & Teaching</SelectItem>
+            <SelectItem value="medical-writing"> Medical Writing</SelectItem>
+            <SelectItem value="consulting"> Healthcare Consulting</SelectItem>
+            <SelectItem value="international"> International Opportunities</SelectItem>
+            <SelectItem value="entrepreneurship"> Healthcare Entrepreneurship</SelectItem>
           </SelectContent>
         </Select>
       </div>
@@ -488,6 +488,7 @@ const CareerGoalsStep = ({ formData, updateFormData }: any) => (
               <SelectValue placeholder="Select range" />
             </SelectTrigger>
             <SelectContent className="bg-white border-slate-200 rounded-lg">
+              <SelectItem value="3-5">₹0-3 LPA</SelectItem>
               <SelectItem value="3-5">₹3-5 LPA</SelectItem>
               <SelectItem value="5-8">₹5-8 LPA</SelectItem>
               <SelectItem value="8-12">₹8-12 LPA</SelectItem>
@@ -506,10 +507,10 @@ const CareerGoalsStep = ({ formData, updateFormData }: any) => (
             <SelectValue placeholder="Select work style" />
           </SelectTrigger>
           <SelectContent className="bg-white border-slate-200 rounded-lg">
-            <SelectItem value="clinical-onsite">🏥 Clinical/Hospital - On-site</SelectItem>
-            <SelectItem value="hybrid">🏢 Hybrid (2-3 days office)</SelectItem>
-            <SelectItem value="remote">💻 Fully Remote</SelectItem>
-            <SelectItem value="flexible">⚡ Flexible</SelectItem>
+            <SelectItem value="clinical-onsite"> On-site</SelectItem>
+            <SelectItem value="hybrid"> Hybrid (2-3 days office)</SelectItem>
+            <SelectItem value="remote"> Fully Remote</SelectItem>
+            <SelectItem value="flexible"> Flexible</SelectItem>
           </SelectContent>
         </Select>
       </div>

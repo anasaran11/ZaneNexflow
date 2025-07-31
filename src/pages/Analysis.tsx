@@ -452,7 +452,7 @@ const Analysis = () => {
                 <Brain className="w-16 h-16 text-navy-600 mx-auto animate-pulse" />
                 <Sparkles className="w-6 h-6 text-autumn-500 absolute top-0 right-6 animate-bounce" />
               </div>
-              <h2 className="text-2xl font-bold text-navy-800 mb-2">Zane AI is Analyzing</h2>
+              <h2 className="text-2xl font-bold text-navy-800 mb-2">Nexflow is Analyzing</h2>
               <p className="text-slate-600">Processing your pharmaceutical profile to find perfect career matches</p>
             </div>
             
@@ -489,7 +489,7 @@ const Analysis = () => {
               <Brain className="w-5 h-5 text-white" />
             </div>
             <div>
-              <span className="text-navy-700 font-bold text-lg">Zane AI</span>
+              <span className="text-navy-700 font-bold text-lg">Nexflow</span>
               <p className="text-slate-500 text-xs">by ZaneProEd</p>
             </div>
           </div>
@@ -511,7 +511,7 @@ const Analysis = () => {
               Welcome, {studentData.fullName || 'Future Pharmacist'}!
             </p>
             <p className="text-lg text-slate-600">
-              Based on your pharmaceutical profile, I've identified comprehensive career opportunities
+              Based on your profile, I've identified comprehensive career opportunities
             </p>
           </div>
 
@@ -548,7 +548,7 @@ const Analysis = () => {
         <div className="max-w-6xl mx-auto mb-8">
           <h2 className="text-2xl font-bold text-navy-800 mb-6 flex items-center">
             <Target className="w-6 h-6 mr-2 text-autumn-500" />
-            Comprehensive PharmD Career Opportunities
+            Comprehensive Career Opportunities
           </h2>
           
           {Object.entries(groupedPaths).map(([category, paths]) => <div key={category} className="mb-8">
@@ -643,7 +643,7 @@ const Analysis = () => {
             <CardContent className="p-8">
               <h2 className="text-2xl font-bold text-white mb-4">Ready to Start Your Pharmaceutical Career Journey?</h2>
               <p className="text-white/90 mb-6">
-                Let Zane AI scan the market for live pharmaceutical opportunities that match your profile
+                Let Nexflow scan the market for live pharmaceutical opportunities that match your profile
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" className="bg-white text-navy-700 hover:bg-slate-100 px-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105" onClick={() => navigate('/job-scan', {
