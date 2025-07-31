@@ -10,9 +10,9 @@ const Analysis = () => {
   const navigate = useNavigate();
   const [analysisProgress, setAnalysisProgress] = useState(0);
   const [isAnalyzing, setIsAnalyzing] = useState(true);
-  const [currentPhase, setCurrentPhase] = useState('Analyzing your pharmaceutical profile...');
+  const [currentPhase, setCurrentPhase] = useState('Analyzing your  profile...');
   const studentData = location.state?.studentData || {};
-  const analysisPhases = ['Analyzing your pharmaceutical profile...', 'Matching your interests with pharmacy careers...', 'Identifying optimal pharmaceutical paths...', 'Calculating career compatibility scores...', 'Generating personalized recommendations...'];
+  const analysisPhases = ['Analyzing your  profile...', 'Matching your interests with pharmacy careers...', 'Identifying optimal  paths...', 'Calculating career compatibility scores...', 'Generating personalized recommendations...'];
   useEffect(() => {
     let phase = 0;
     const interval = setInterval(() => {
@@ -453,7 +453,7 @@ const Analysis = () => {
                 <Sparkles className="w-6 h-6 text-autumn-500 absolute top-0 right-6 animate-bounce" />
               </div>
               <h2 className="text-2xl font-bold text-navy-800 mb-2">Nexflow is Analyzing</h2>
-              <p className="text-slate-600">Processing your pharmaceutical profile to find perfect career matches</p>
+              <p className="text-slate-600">Processing your  profile to find perfect career matches</p>
             </div>
             
             <div className="space-y-4">
@@ -508,7 +508,7 @@ const Analysis = () => {
               Your Recommended Career Path
             </h1>
             <p className="text-xl text-slate-600 mb-2">
-              Welcome, {studentData.fullName || 'Future Pharmacist'}!
+              Welcome, {studentData.fullName || '👋🏻'}!
             </p>
             <p className="text-lg text-slate-600">
               Based on your profile, I've identified comprehensive career opportunities

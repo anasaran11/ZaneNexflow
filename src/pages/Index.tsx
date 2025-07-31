@@ -7,7 +7,7 @@ import { Link, useNavigate } from "react-router-dom";
 const Index = () => {
   const navigate = useNavigate();
 
-  const handleGetStarted = () => {
+  const handleletsflow = () => {
     navigate('/intake');
   };
 
@@ -30,8 +30,8 @@ const Index = () => {
             <a href="#process" className="text-slate-600 hover:text-navy-600 transition-colors">How it Works</a>
             <a href="#contact" className="text-slate-600 hover:text-navy-600 transition-colors">Contact</a>
             
-            <Button onClick={handleGetStarted} className="bg-gradient-to-r from-navy-600 to-autumn-500 hover:from-navy-700 hover:to-autumn-600 text-white rounded-xl">
-              Get Started
+            <Button onClick={handleletsflow} className="bg-gradient-to-r from-navy-600 to-autumn-500 hover:from-navy-700 hover:to-autumn-600 text-white rounded-xl">
+              Let's Flow
             </Button>
           </nav>
         </div>
@@ -48,7 +48,7 @@ const Index = () => {
             
             <h1 className="text-5xl md:text-7xl font-bold text-navy-800 mb-6 leading-tight animate-fade-in">
               Meet
-              <span className="bg-gradient-to-r from-navy-600 to-autumn-500 bg-clip-text text-transparent"> Nexflow</span>
+              <span className="bg-gradient-to-r from-navy-600 to-autumn-500 bg-clip-text text-transparent"> Zane Nexflow</span>
             </h1>
             
             <p className="text-xl text-navy-600 font-medium mb-4 animate-fade-in">Smart Career Mapping for Healthcare Professionals</p>
@@ -58,7 +58,7 @@ const Index = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16 animate-fade-in">
-              <Button onClick={handleGetStarted} size="lg" className="bg-gradient-to-r from-navy-600 to-autumn-500 hover:from-navy-700 hover:to-autumn-600 text-white px-8 py-4 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
+              <Button onClick={handleletsflow} size="lg" className="bg-gradient-to-r from-navy-600 to-autumn-500 hover:from-navy-700 hover:to-autumn-600 text-white px-8 py-4 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
                 Start Your Career Journey
                 <Target className="w-5 h-5 ml-2" />
               </Button>
@@ -218,7 +218,7 @@ const Index = () => {
           <div className="max-w-3xl mx-auto">
             <h2 className="text-4xl font-bold text-white mb-6">Ready to Transform Your Healthcare Career?</h2>
             <p className="text-xl text-white/90 mb-8">Join thousands of healthcare graduates who've accelerated their career success with Nexflow</p>
-            <Button onClick={handleGetStarted} size="lg" className="bg-white text-navy-700 hover:bg-slate-100 px-12 py-4 text-xl font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
+            <Button onClick={handleletsflow} size="lg" className="bg-white text-navy-700 hover:bg-slate-100 px-12 py-4 text-xl font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
               Begin Your Journey with Nexflow
             </Button>
           </div>
@@ -238,7 +238,7 @@ const Index = () => {
                 <p className="text-slate-500 text-sm">by ZaneProEd</p>
               </div>
             </div>
-            <div className="text-slate-500 text-sm">© 2024 ZaneProEd. Transforming healthcare careers with intelligence.</div>
+            <div className="text-slate-500 text-sm">© 2025 ZaneProEd. Transforming healthcare careers with intelligence.</div>
           </div>
         </div>
       </footer>
