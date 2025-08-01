@@ -177,7 +177,9 @@ const JobScan = () => {
               <div className="w-8 h-8 bg-gradient-to-r from-navy-600 to-navy-800 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-sm">N</span>
               </div>
-              <span className="text-navy-800 font-bold text-xl">Nexflow</span>
+              <div className="flex flex-col leading-tight"></div>
+               <span className="text-navy-700 font-bold text-lg">Nexflow</span>
+              <p className="text-slate-500 text-xs">by ZaneProEd</p>
             </div>
           </div>
         </div>
@@ -327,7 +329,7 @@ const JobScan = () => {
               </div>
               <span className="text-navy-600 font-semibold">ZaneProEd</span>
             </div>
-            <p className="text-navy-500 text-sm">Smart Career Mapping for Pharm.D & B.Pharm Graduates</p>
+            <p className="text-navy-500 text-sm">Smart Career Mapping for Healthcare Graduates</p>
           </div>
         </div>
       </div>
