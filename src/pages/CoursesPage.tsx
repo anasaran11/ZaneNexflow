@@ -30,7 +30,7 @@ const CoursesPage = () => {
       duration: "12 weeks",
       students: "2,500+",
       rating: 4.9,
-      price: "₹25,000",
+      price: "₹32,990",
       description: "Comprehensive clinical research training with real-world projects and industry mentorship.",
       isPriority: true,
       features: ["ICH-GCP Certification", "Real Clinical Trials", "Job Placement Support", "Industry Projects"]
@@ -101,7 +101,7 @@ const CoursesPage = () => {
       duration: "6 weeks",
       students: "8,500+",
       rating: 4.3,
-      price: "₹1,299",
+      price: "₹32,990",
       description: "Basic pharmacovigilance concepts and practices for beginners.",
       isPriority: false,
       features: ["Lifetime Access", "Mobile App", "Certificate", "Practical Examples"]
